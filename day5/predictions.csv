@@ -1,0 +1,6 @@
+customerID,Churn_Probability,Predicted_Churn,Prediction_Label
+NEW001,0.018518182,0,No Churn
+NEW002,0.9323381,1,Churn
+NEW003,0.16310976,0,No Churn
+NEW004,0.5581748,1,Churn
+NEW005,0.013791258,0,No Churn
