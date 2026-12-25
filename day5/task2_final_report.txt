@@ -1,0 +1,42 @@
+
+WEEK 2 - DAY 5
+CUSTOMER CHURN PREDICTION - FINAL REPORT
+
+1. PROBLEM
+Customer churn means customers leaving a company.
+The objective is to predict customers who may discontinue
+their telecom services.
+
+2. DATA
+Dataset: Telco Customer Churn
+Target: Churn
+Training samples: 5634
+Held-out test samples: 1409
+
+3. METHOD
+Feature engineering and data preprocessing were performed.
+Logistic Regression and Random Forest were tuned using
+RandomizedSearchCV with ROC-AUC scoring.
+XGBoost was trained with class imbalance handling.
+The selected model was evaluated on the held-out test set.
+
+4. RESULTS
+Selected Model: XGBoost
+Test ROC-AUC: 0.8437
+Test F1 Score: 0.6293
+Decision Threshold: 0.5395
+
+5. LIMITATIONS
+Results depend on the quality and representativeness
+of the dataset. Customer behaviour may change over time.
+The model may produce false positive and false negative
+predictions.
+
+6. RECOMMENDATIONS
+Identify customers with high churn probability.
+Offer suitable retention plans and customer support.
+Monitor model performance using new customer data.
+
+7. CONCLUSION
+The trained model predicts customer churn probability.
+The model and prediction script are saved for reuse.
